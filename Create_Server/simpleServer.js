@@ -4,5 +4,5 @@
 const http = require("http");
 http.createServer((req, res)=>{
  res.write("<h1> Jay Shree Krishna </h1>")
- res.end("Hello"); //end karna jaruri hota hai
+ res.end("Hello Ji"); //end karna jaruri hota hai
 }).listen(4800) // port define krna jaruri hai
